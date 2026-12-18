@@ -1,0 +1,18 @@
+[package]
+name = "finn-capture"
+version = "0.1.0"
+edition = "2021"
+description = "Compact floating glass screenshot utility for FinnOS"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "finn-capture"
+path = "src/main.rs"
+
+[dependencies]
+gtk = "0.18"
+finn-ui = { git = "https://github.com/Finn-Technologies/FinnOS-SDK", rev = "2a9e4ff87b98748e522dbe8480180e9daff70399" }
+finn-session-client = { git = "https://github.com/Finn-Technologies/FinnOS-SDK", rev = "2a9e4ff87b98748e522dbe8480180e9daff70399" }
+image = { version = "0.25", default-features = false, features = ["png"] }
+libc = "0.2"
